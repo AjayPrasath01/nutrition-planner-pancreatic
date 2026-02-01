@@ -1,0 +1,34 @@
+Food ID,Food Name,Category,Grams,kcal,Carbs (g),Protein (g),Fat (g),Fiber (g),Rating (1-5),Notes
+F001,White Rice (cooked),Carb,100,200,45,4,0.4,0.6,,Easy digest
+F002,Rice Porridge (kanji),Carb,100,150,32,3,0.3,0.4,,Very soft
+F003,Oats (cooked),Carb,100,150,27,5,3,4,,Start small
+F004,Boiled Potato,Carb,100,160,37,4,0.2,3,,
+F005,Sweet Potato,Carb,100,90,21,2,0.1,3,,
+F006,Banana,Fruit,100,105,27,1.3,0.4,3,,
+F007,Papaya,Fruit,100,55,14,1,0.2,2.5,,
+F008,Stewed Apple,Fruit,100,65,17,0.5,0.2,2,,
+F009,Whey Protein Isolate,Protein,100,120,3,24,1,0,,Low fat
+F010,Egg White,Protein,100,17,0.2,3.6,0.05,0,,
+F011,Whole Egg (boiled),Protein,100,70,0.5,6,5,0,,Limit
+F012,Chicken Breast (skinless),Protein,100,165,0,31,3.6,0,,
+F013,Steamed Fish,Protein,100,140,0,26,2,0,,
+F014,Paneer (low fat),Protein,100,150,5,20,5,0,,
+F015,Moong Dal (cooked),Protein,100,210,38,14,1,6,,
+F016,Masoor Dal,Protein,100,230,40,18,1,8,,
+F017,Yogurt / Curd (low fat),Dairy,100,120,12,8,3,0,,Probiotic
+F018,Low Fat Milk,Dairy,100,100,12,8,1.5,0,,
+F019,White Bread,Carb,100,140,28,6,2,1,,
+F020,Idli,Carb,100,140,28,6,1,2,,
+F021,Plain Dosa,Carb,100,170,30,6,3,2,,Low oil
+F022,Vegetable Soup (blended),Veg,100,80,15,3,1,2,,
+F023,Boiled Carrot,Veg,100,50,12,1,0.2,4,,
+F024,Boiled Pumpkin,Veg,100,50,13,1,0.2,3,,
+F025,Oral Nutrition Shake,Supplement,100,300,40,20,6,1,,Medical
+F026,Wheat Bread (soft),Carb,100,150,26,7,2.5,4,,If tolerated
+F027,Sweet Corn (boiled),Carb,100,140,31,5,2,3.5,,Start small
+F028,Popcorn (air popped),Snack,100,90,18,3,1,3.5,,Occasional
+F029,Broccoli (well cooked),Veg,100,55,11,4,0.6,5,,Gas possible
+F030,Ice Cream (vanilla),Dessert,100,140,18,3,7,0,,Occasional
+F031,Boiled Peanuts,Protein/Fat,100,200,16,9,14,4,,Small qty
+F032,Peanut Butter,Spread,100,95,3,4,8,1,,Limited
+F033,Deep Fried Foods,Junk,100,,,,,,Avoid
